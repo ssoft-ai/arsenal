@@ -66,6 +66,7 @@ Out of scope:
 | [catalog.md](catalog.md) | items and their kinds, the sources read, search and load |
 | [reminder.md](reminder.md) | what prompts the agent to search, and what the person sees of it |
 | [invocation.md](invocation.md) | calling a named item on demand |
+| [stores.md](stores.md) | team git stores, their copies and access |
 
 ## Requirements
 
@@ -95,4 +96,5 @@ An origin may join several of these, each for the part of the requirement it cov
 | ID | Question | Settles | Where |
 |---|---|---|---|
 | R-1 | which requests get the reminder to search | REM-2 | [reminder.md](reminder.md) |
-| R-3 | what Codex offers for agents, commands and plugin mechanisms, and what a subagent of each supported agent can take | CAT-4, CAT-6, CAT-10, CAT-16, CAT-23, CAT-24, REM-1, REM-2, REM-4, INV-1, INV-3, INV-5 | [catalog.md](catalog.md) |
+| R-2 | what happens to a store's copy when the hosting refuses access | STO-10, STO-12 | [stores.md](stores.md) |
+| R-3 | what Codex offers for agents, commands and plugin mechanisms, and what a subagent of each supported agent can take | CAT-4, CAT-6, CAT-10, CAT-16, CAT-23, CAT-24, REM-1, REM-2, REM-4, INV-1, INV-3, INV-5, STO-9, STO-10 | [catalog.md](catalog.md) |
