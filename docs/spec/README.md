@@ -67,6 +67,7 @@ Out of scope:
 | [reminder.md](reminder.md) | what prompts the agent to search, and what the person sees of it |
 | [invocation.md](invocation.md) | calling a named item on demand |
 | [stores.md](stores.md) | team git stores, their copies and access |
+| [health.md](health.md) | what the arsenal holds, costs and leaves unused, the state of stores, what is broken |
 
 ## Requirements
 
@@ -97,4 +98,6 @@ An origin may join several of these, each for the part of the requirement it cov
 |---|---|---|---|
 | R-1 | which requests get the reminder to search | REM-2 | [reminder.md](reminder.md) |
 | R-2 | what happens to a store's copy when the hosting refuses access | STO-10, STO-12 | [stores.md](stores.md) |
-| R-3 | what Codex offers for agents, commands and plugin mechanisms, and what a subagent of each supported agent can take | CAT-4, CAT-6, CAT-10, CAT-16, CAT-23, CAT-24, REM-1, REM-2, REM-4, INV-1, INV-3, INV-5, STO-9, STO-10 | [catalog.md](catalog.md) |
+| R-3 | what Codex offers for agents, commands and plugin mechanisms, and what a subagent of each supported agent can take | CAT-4, CAT-6, CAT-10, CAT-16, CAT-23, CAT-24, REM-1, REM-2, REM-4, INV-1, INV-3, INV-5, STO-9, STO-10, HLT-1 | [catalog.md](catalog.md) |
+| R-4 | what a plugin can measure of its agent's own mechanisms | HLT-4, HLT-5 | [health.md](health.md) |
+| R-5 | whether the session-start notice of a newly enabled plugin and the periodic check of unused plugins, planned by the project plugin-audit, carry over, an owner decision | HLT-1 | [health.md](health.md) |
