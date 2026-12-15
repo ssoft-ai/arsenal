@@ -61,6 +61,7 @@ Out of scope:
 | File | Holds |
 |---|---|
 | [stakeholder-needs.md](stakeholder-needs.md) | the stakeholders, their needs and the constraints on the solution |
+| [catalog.md](catalog.md) | resources and their kinds, the sources read, search and load |
 
 ## Requirements
 
@@ -87,4 +88,6 @@ An origin may join several of these, each for the part of the requirement it cov
 
 ## Open research
 
-None.
+| ID | Question | Settles | Where |
+|---|---|---|---|
+| R-3 | what Codex offers for agents, commands and plugin mechanisms, and what a subagent of each supported agent can take | CAT-4, CAT-6, CAT-10, CAT-16, CAT-23, CAT-24 | [catalog.md](catalog.md) |
