@@ -65,6 +65,7 @@ Out of scope:
 | [reminder.md](reminder.md) | what prompts the agent to search, and what the user sees of it |
 | [invocation.md](invocation.md) | calling a named resource on demand |
 | [stores.md](stores.md) | git stores, their copies and access |
+| [health.md](health.md) | what the arsenal holds and costs, the state of stores, what is broken |
 
 ## Requirements
 
@@ -95,3 +96,4 @@ An origin may join several of these, each for the part of the requirement it cov
 |---|---|---|---|
 | R-1 | how the agent comes to search the catalog for a new task | REM-1, REM-2 | [reminder.md](reminder.md) |
 | R-3 | what Codex offers for agents, commands and plugin mechanisms, and what a subagent of each supported agent can take | CAT-4, CAT-6, CAT-10, CAT-16, CAT-23, CAT-24, REM-1, REM-2, REM-4, INV-1, INV-3, INV-5, INV-6, STO-9, STO-10 | [catalog.md](catalog.md) |
+| R-4 | what a plugin can measure of its agent's own mechanisms | HLT-4 | [health.md](health.md) |
